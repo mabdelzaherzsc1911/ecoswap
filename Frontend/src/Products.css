@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+font-family: Arial, sans-serif;
+}
+
+
+/* ── NAV ── */
+nav{
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 55px;
+    /* position: sticky; */
+    position: relative;
+    top: 0;
+    z-index: 1000;
+
+}
+
+.logo{
+    width: 150px;
+    height: 75px;
+    cursor: pointer;
+}
+
+.img2, .img3, .img4, .img5{
+    cursor: pointer;
+    width: 26px;
+}
+
+.nav-icons {
+display: flex;
+gap: 45px;
+padding-right: 40px;
+}
+
+.nav-links {
+display: flex;
+gap: 55px;
+list-style: none;
+font-family: Arial, sans-serif;
+}
+
+.nav-links a {
+text-decoration: none;
+color: #5A5353;
+font-size: 20px;
+}
+
+/* /////////////////////////////////////////////////////// */
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    margin-top: 40px;
+    padding-bottom: 20px;
+
+}
+
+.categories {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+}
+
+.cat-btn.active {
+    background-color: #4C8174;
+    color: white;
+    border-color: #4C8174;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.cat-btn {
+    padding: 8px 25px;
+    border-radius: 12px;
+    border: 1px solid #333;
+    background: #fff;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.product-card {
+    background-color: #D9D9D9;
+    border-radius: 40px;
+    padding: 25px;
+    /* padding-left: 100px; */
+    text-align: center;
+    position: relative;
+    box-shadow: 0 5px 33px rgba(105, 104, 104, 0.1);
+}
+
+.saved-icon{
+    top: 25px;
+    left: 22px;
+    width: 30px;
+    height: 33px;
+    position: absolute;
+    cursor: pointer;
+}
+
+.product-img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 15px;
+}
+
+.product-name {
+    font-size: 18px;
+    margin: 10px 0 5px;
+    color: #000;
+}
+
+.product-status {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.btn-more, .btn-request {
+    width: 100%;
+    padding: 12px;
+    border-radius: 15px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+}
+
+.btn-more {
+    background-color: #4C8174;
+    color: white;
+}
+
+.btn-request {
+    background-color: #E2E8E1;
+    color: #333;
+    margin-bottom: 0;
+}
+
+.btn-more:hover, .btn-request:hover {
+    opacity: 0.9;
+}
